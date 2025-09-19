@@ -1,0 +1,52 @@
+body {
+    font-size: 12px;
+    font-family: 'Courier New', Courier, monospace;
+    padding: 10;
+}
+
+header {
+    background-color: rgb(41, 4, 77);
+    color: rgb(252, 252, 250);
+    text-align: center;
+    padding: 1rem;
+}
+
+main {
+    padding: 2rem;
+    text-align: center;
+}
+
+.signup,
+.signin {
+    max-width: 300px;
+    margin: 0 auto;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid grey;
+    border-radius: 3px;
+}
+
+button {
+    display: inline-block;
+    padding: 8px 20px;
+    background-color: azure;
+    color: rgb(3, 49, 49);
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(248, 241, 241);
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: rgb(41, 4, 77);
+    color: rgb(250, 248, 248);
+}
